@@ -1,0 +1,17 @@
+torch==2.2.2
+torchvision==0.17.2
+tensorflow==2.16.1
+opencv-python==4.10.0.84
+numpy==1.25.2
+Pillow==10.2.0
+scipy==1.11.4
+matplotlib==3.9.0
+PyYAML==6.0.1
+requests==2.31.0
+tqdm==4.67.1
+seaborn==0.13.2
+pandas==2.2.1
+ultralytics==8.3.179
+wandb==0.18.5
+seedir==0.4.5
+emoji==2.14.1

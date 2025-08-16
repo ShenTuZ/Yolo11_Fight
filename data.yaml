@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['fight', 'nofight', 'ready']
+
+roboflow:
+  workspace: fall3
+  project: fight-yinjf
+  version: 4
+  license: BY-NC-SA 4.0
+  url: https://universe.roboflow.com/fall3/fight-yinjf/dataset/4
